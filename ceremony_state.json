@@ -1,7 +1,7 @@
 {
   "initiator": "0x21a1d74bf75776432ffc94163ddb4bffe35b0b78e7ab8fcb7401ebac0ddb32d9",
   "phase": "contributing",
-  "currentKey": 17,
+  "currentKey": 18,
   "contributors": [
     {
       "name": "0x21a1d74bf75776432ffc94163ddb4bffe35b0b78e7ab8fcb7401ebac0ddb32d9",
@@ -110,6 +110,12 @@
       "keyNumber": 17,
       "timestamp": 1765044934393,
       "attestationHash": "7c93a1470d978ef2043244ee434082c1edcfac0bd61e214b69baf64a96b916e0"
+    },
+    {
+      "name": "0xf5abbb44e3ef6e0ca3318f196dd79e096e96cddb84671bf53a73b341cd07d208",
+      "keyNumber": 18,
+      "timestamp": 1765119274788,
+      "attestationHash": "51dd026072bd79a32cc518f13e41ea5ce7ab03e57bc67e2814ad659d5319c8c5"
     }
   ],
   "circuitName": "identity_with_merkle",
